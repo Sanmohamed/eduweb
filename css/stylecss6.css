@@ -1,0 +1,419 @@
+*,:after ,:before{
+   border:0 solid #e5e7eb;
+   box-sizing: border-box;
+}
+*{
+ scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width: 12px;
+    height: 12px;
+}
+::-webkit-scrollbar-thumb{
+  box-shadow: inset 0 0 6px(46,46,46,3);
+  border-radius: 8px;
+  background-color: #9eea5c;
+}
+::-webkit-scrollbar-track{
+  background: #f1f1f1;
+  box-shadow: inset 0 0 6px(46,46,46,3);
+}
+body{
+    background-color: rgb(0, 0, 0);
+    margin: 0;
+}
+
+header {
+ background-color: rgb(50,53 ,56);
+ display: flex;
+ justify-content: space-evenly;
+ align-items: center;
+ padding: 1% 1%;
+ margin-bottom: 2px;
+}
+
+
+
+header nav ul{
+    display: flex;
+    list-style: none;
+   margin-left: 17%;
+  white-space: nowrap;
+}
+
+header nav ul li {
+ margin:  0 9px;
+}
+
+header nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+header img{
+ margin-left: 2%;
+}
+
+.buts{
+ display: flex;
+ gap: 10px;
+
+}
+
+.buts a {
+  
+ text-decoration: none;
+ color: white;
+ border-radius: 8px;
+ border: 3px solid rgb(251, 251, 251);
+ font-size: 16px;
+ padding: 6px 6px;
+ transform: translate(1%,0);
+ padding: 2% 2%;
+ white-space: nowrap;
+ margin: 0 1%;
+}
+
+.cart img{
+ margin: 0 240%;
+}
+
+#a1{
+ background-color: rgb(180, 255, 89);
+ color: black;
+ border:2px solid;
+
+}
+main{
+ width: 100%;
+ display: flex;
+ margin-top: 2.5rem;
+ margin-bottom: 2.5rem;
+ gap:2.5rem;
+flex-direction: column;
+}
+
+.thep{
+ background-color: rgb(71,74,77);
+ padding: 50px 50px;
+ border-radius: 1.5rem;
+  
+}
+.thep h3{
+ font-size: 30px;
+ color: white;
+ margin-bottom: 2.5rem;
+ text-align: center;
+}
+.thef{
+ display: flex;
+ justify-content: center;
+ margin-bottom: 20px;
+}
+.thej{
+ display: grid;
+ grid-template-rows: repeat(2,minmax(0, 1fr));
+ place-content: center;
+ place-items: center;
+}
+.theh{
+ padding: 1.5rem;
+  border-width: 2px;
+  border-color:rgb(41, 99, 207);
+  position: relative;
+  cursor: pointer;
+  border: 1rem;
+}
+ .theg{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap:.75rem;
+ }
+.thed img{
+ border-radius: 1rem;
+ width: 6rem;
+ height: 6rem;
+ overflow:hidden;
+}
+.thei{
+ text-align: center;
+}
+.thei h4{
+ color: white;
+ font-size:30px;
+ margin: 0;
+}
+.thei p{
+  color: rgb(187, 178, 178);
+  font-size: 17px;
+  margin: 0;
+}
+.pg{
+ text-align: center;
+}
+.pg h4{
+ color: white;
+ font-size:30px;
+ margin: 0;
+}
+.pg p{
+  color: rgb(187, 178, 178);
+  font-size: 17px;
+  margin: 0;
+}
+.thep2{
+ background-color: rgb(71,74,77);
+ padding: 70px 70px;
+ border-radius: 1.5rem;
+}
+footer{
+ height: auto;
+ width: 100%;
+ padding: 70px 70px;
+ background-color: rgb(50,53 ,56)
+}
+
+.fot{
+ display: flex;
+ flex-direction: row;
+ justify-content: center;
+ align-items: center;
+ margin-left: 5rem;
+ margin-right: 5rem;
+  color: rgb(199, 207, 242);
+  padding-bottom: 20px;
+}
+
+.cont{
+ display: flex;
+ flex-direction: column;
+align-items: center;
+margin: 2px 0;
+}
+.count h4 {
+ font-size: 26px;
+ margin:0;
+}
+.cont p{
+ margin:0;
+ font-size: 18px;
+}
+
+.cont2{
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.cont2 a{
+ text-decoration: none;
+ color: rgb(199, 207, 242);
+}
+
+.fot2 {
+ display: flex;
+ flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(71,74 ,77) ;
+  padding: 8rem 8rem;
+  width: 100%;
+  margin-left: .5rem;
+  margin-right: .5rem;
+  border-radius: 22px;
+}
+.fot3{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 20px; 
+  margin: 0 1px;
+}
+
+.fot3 p{
+ color: rgb(199, 207, 242);
+ font-size: 20px;
+}
+ .fot4 {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+ }
+.fot4 h3{
+ font-size: 30px;
+ color: white;
+}
+@media screen and (min-width:1024px) and (max-width:1439px) {
+  header img{
+    margin-left: 4px;
+  }
+   
+  header nav ul {
+    margin-left: 10px ;
+    justify-content: center;
+  }
+  .cart{
+    margin-right:4px;
+  }
+  .cart img {
+    margin: 0 auto;
+  }
+}
+@media screen and (min-width:768px) and (max-width: 1023px) {
+  header{
+   width: 140%;
+   height: auto;
+   flex-direction: row;
+   text-align: center;
+   padding: 10px;
+  }
+  header nav ul {
+    margin: 10px ;
+    justify-content: center;
+
+  }
+ .cart img{
+   margin: 0 auto;
+ }
+ .thep{
+  width: 140%;
+ }
+ .thej{
+  grid-template-columns: repeat(1,minmax(0,1fr));
+ }
+ .thep2{
+  width: 140%;
+ }
+  footer{
+  width: 140%;
+  padding: 5px 5px;
+  margin-top: 13px;
+ }
+ .fot{
+  flex-direction: row;
+ }
+ .fot2{
+  margin: 0;
+  flex-direction: row;
+ }
+ .fot5{
+  display: flex;
+  flex-direction: row;
+ }
+}
+
+@media screen and (min-width:425px) and (max-width: 767px){
+   header{
+   width: 120%;
+   height: auto;
+   flex-direction: column;
+   text-align: center;
+   padding: 10px;
+  }
+  header nav ul {
+    margin: 10px ;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+ .cart img{
+ margin: 0 auto;
+ }
+  #b1{
+    width: 10%;
+  }
+ .buts{
+  flex-direction: row;
+ }
+ .thep{
+  width: 120%;
+ }
+ .thej{
+  grid-template-columns: repeat(1,minmax(0,1fr));
+ }
+ .thep2{
+  width: 120%;
+ }
+  footer{
+  width: 120%;
+ }
+ .fot{
+  flex-direction: column;
+ }
+ .fot2{
+  margin: 0;
+  flex-direction: column;
+ }
+ .fot3{
+flex-direction: column;
+ }
+ 
+ .fot4{
+  flex-direction: column;
+ }
+
+ .fot5{
+  display: flex;
+  flex-direction: column;
+ }
+}
+@media screen and (min-width:320px) and (max-width: 425px) {
+   header{
+   width: 120%;
+   height: auto;
+   flex-direction: column;
+   text-align: center;
+   padding: 10px;
+  }
+  header nav ul {
+    margin: 10px ;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+ .cart img{
+ margin: 0 auto;
+ }
+  #b1{
+    width: 10%;
+  }
+ .buts{
+  flex-direction: row;
+ }
+ .thep{
+  width: 120%;
+ }
+ .thej{
+  grid-template-columns: repeat(1,minmax(0,1fr));
+ }
+ .thep2{
+  width: 120%;
+ }
+  footer{
+  width: 120%;
+ }
+ .fot{
+  flex-direction: column;
+ }
+ .fot2{
+  margin: 0;
+  flex-direction: column;
+ }
+ .fot3{
+flex-direction: column;
+ }
+ 
+ .fot4{
+  flex-direction: column;
+ }
+
+ .fot5{
+  display: flex;
+  flex-direction: column;
+ }
+}
+
+/*90 93 96//*243 244 246
